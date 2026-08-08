@@ -78,18 +78,6 @@ Building whatever comes to mind
   <a href="https://github.com/Cajuut"><img src="https://tr7zw.github.io/uikit/social_buttons_icon/Github-Button-64.png"></a>
 </p>
 
----
-
-## Message
-
-<p align="center">
-<samp>
-One day, one life.
-</samp>
-</p>
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4500,100:ff8c00&height=120&section=footer" />
 </p>
